@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Simple page layout: title, status, board, reset button -->
+  <main>
+    <h1>Tic Tac Toe</h1>
+    <!-- Shows whose turn it is, or who won / draw -->
+    <p id="status">Player Y's turn</p>
+
+    <!-- 3x3 grid of clickable cells (filled by JavaScript) -->
+    <div id="board" class="board" aria-label="Tic tac toe board"></div>
+
+    <button id="reset" type="button">Play again</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
